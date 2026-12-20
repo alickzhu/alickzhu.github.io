@@ -5,7 +5,7 @@
 
 ## 🤔 LLM Reasoning, Decoding & Code Intelligence
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR-2027</div><img src='/images/papers/syntaxbpe.png' alt="SyntaxBPE 两阶段分词器构建流程" width="100%" style="padding-top: 1.75rem; background: white;"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR-2027</div><img class="paper-image-wide" src='/images/papers/syntaxbpe.png' alt="SyntaxBPE 两阶段分词器构建流程" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [SyntaxBPE: Learning Which Code Boundaries to Cross](https://openreview.net/forum?id=sFUbqvhx3m) <br>
