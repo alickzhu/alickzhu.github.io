@@ -55,7 +55,7 @@
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP-2026 Oral</div><img src='/images/papers/follow-latent-roadmap.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' id='paper-follow-latent-roadmap'><div class='paper-box-image'><div><div class="badge">EMNLP-2026 Oral</div><img src='/images/papers/follow-latent-roadmap.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Follow the Latent Roadmap: Navigating Revocable Decoding for Diffusion LLMs with Anchor Tokens](https://arxiv.org/abs/2606.16847) <br>
@@ -65,7 +65,7 @@ Yizhen Yao\*, **Qinglin Zhu**\*, Runcong Zhao, Xiangxiang Dai, Yanzheng Xiang, Y
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL-2024</div><img src='/images/papers/mirror.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' id='paper-mirror'><div class='paper-box-image'><div><div class="badge">ACL-2024</div><img src='/images/papers/mirror.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Mirror: A Multiple-perspective Self-Reflection Method for Knowledge-rich Reasoning](https://arxiv.org/abs/2402.14963) <br>
@@ -107,7 +107,7 @@ Zhanghao Hu, **Qinglin Zhu**, Siya Qi, Yulan He, Hanqi Yan, Lin Gui.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL-2025</div><img src='/images/papers/embqa.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' id='paper-embqa'><div class='paper-box-image'><div><div class="badge">ACL-2025</div><img src='/images/papers/embqa.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Beyond Prompting: An Efficient Embedding Framework for Open-Domain Question Answering](https://arxiv.org/abs/2503.01606)  <br>
@@ -123,7 +123,7 @@ Zhanghao Hu, Hanqi Yan, <b>Qinglin Zhu†</b>, Zhenyi Shen, Yulan He, Lin Gui.
 
 ## 📚 Narrative Understanding
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL-2026 Demo</div><img src='/images/papers/symbolic-thought.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' id='paper-symbolic-thought'><div class='paper-box-image'><div><div class="badge">ACL-2026 Demo</div><img src='/images/papers/symbolic-thought.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [SymbolicThought: Integrating Language Models and Symbolic Reasoning for Consistent and Interpretable Human Relationship Understanding](https://arxiv.org/abs/2507.04189) <br>
@@ -134,7 +134,7 @@ Runcong Zhao, **Qinglin Zhu**\*, Hainiu Xu, Bin Liang, Yulan He, Lin Gui.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div class="badge">ACL-2024 Findings</div><div><img src='/images/papers/conan.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' id='paper-conan'><div class='paper-box-image'><div class="badge">ACL-2024 Findings</div><div><img src='/images/papers/conan.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Large Language Models Fall Short: Understanding Complex Relationships in Detective Narratives](https://arxiv.org/abs/2402.11051)<br>
@@ -145,7 +145,7 @@ Runcong Zhao\*, **Qinglin Zhu**\* , Hainiu Xu, Jiazheng Li, Yuxiang Zhou, Yulan 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='/images/papers/player.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' id='paper-player'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='/images/papers/player.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [PLAYER*: Enhancing LLM-based Multi-Agent Communication and Interaction in Murder Mystery Games](https://arxiv.org/abs/2404.17662) <br>
