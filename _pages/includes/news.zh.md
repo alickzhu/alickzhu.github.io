@@ -3,6 +3,7 @@
 
 - *2026.12*: 🎉 1 篇论文被 [ICLR 2027](https://iclr.cc/Conferences/2027) 接收
 - *2026.11*: 🎉 1 篇论文被 [EACL 2026](https://2026.eacl.org/) 接收
+- *2026.11*: 🧑‍💻 完成在 [微软亚洲研究院（MSRA）](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) <img src='/images/logos/microsoft.svg' style="width: 3em; vertical-align: middle;"> 为期 18 个月的研究实习
 - *2026.09*: 🎉 3 篇论文被 [NeurIPS 2026](https://neurips.cc/Conferences/2026) 接收
 - *2026.07*: 🎉 1 篇论文被 [EMNLP 2026](https://2026.emnlp.org/) 接收（**Oral**🌟）
 - *2026.07*: 🎉 1 篇论文被 [ASE 2026](https://conf.researchr.org/home/ase-2026) 接收
@@ -11,7 +12,6 @@
 - *2026.04*: 🎉 1 篇论文被 [ACL 2026](https://2026.aclweb.org/) 接收（Demo Track）
 - *2025.11*: 🎉 1 篇论文被 [AAAI 2026](https://aaai.org/conference/aaai/aaai-26/) 接收（**Oral**🌟）
 - *2025.08*: 🎉 1 篇论文被 [EMNLP 2025](https://2025.emnlp.org/) 接收  
-- *2025.05*: 🧑‍💻 入职 [微软亚洲研究院（MSRA）](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) <img src='/images/logos/microsoft.svg' style="width: 3em; vertical-align: middle;"> 实习  
 - *2025.05*: 🎉 1 篇论文被 [ACL 2025](https://2025.aclweb.org/index.html) 接收  
 - *2025.05*: 🎉 1 篇论文被 [ICML 2025](https://icml.cc/Conferences/2025)（**Spotlight**🌟）接收  
 - *2024.11*: 💬 [“大语言模型在侦探小说中的复杂推理理解”受邀报告](https://sist.bfsu.edu.cn/info/1391/1591.htm)，北京外国语大学  

@@ -6,6 +6,6 @@ I completed both my Bachelor's and Master's degrees in Computer Science and Tech
 
 I previously interned at [**Tencent Music Entertainment**](https://www.tencentmusic.com/en-us/) for nine months and at [**Shopee**](https://www.sea.com/products/shopee) for four months. I also spent five months at [**Baidu**](https://usa.baidu.com/) as a natural language processing algorithm engineer.
 
-I am currently a research intern at [**Microsoft Research Asia**](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) <img src='/images/logos/microsoft.svg' style="width: 4em;"> in Beijing. At MSRA, I have built large-scale training datasets and trained large language models across hundreds of GPUs.
+From May 2025 to November 2026, I was a research intern at [**Microsoft Research Asia**](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) <img src='/images/logos/microsoft.svg' style="width: 4em;"> in Beijing. During the internship, I built large-scale training datasets and trained large language models across hundreds of GPUs.
 
 ⭐ **I am actively seeking job opportunities. Please feel free to [contact me](mailto:zhuqlfx@gmail.com) about relevant openings.**

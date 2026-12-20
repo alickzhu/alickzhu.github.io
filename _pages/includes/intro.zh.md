@@ -7,6 +7,6 @@
 
 我曾在[腾讯音乐娱乐](https://www.tencentmusic.com/en-us/)(为期9个月)、[虾皮](https://www.sea.com/products/shopee)(逐风计划, 为期4个月)实习，并在[百度](https://usa.baidu.com/)担任自然语言处理算法工程师(为期5个月)。
 
-目前我在北京的[微软亚洲研究院](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) <img src='/images/logos/microsoft.svg' style="width: 4em;">担任研究实习生。在此期间，我构建了大规模训练数据集，并使用数百张 GPU 训练大语言模型。
+2025 年 5 月至 2026 年 11 月，我在北京的[微软亚洲研究院](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) <img src='/images/logos/microsoft.svg' style="width: 4em;">担任研究实习生。在此期间，我构建了大规模训练数据集，并使用数百张 GPU 训练大语言模型。
 
 **我正在积极寻找工作机会，欢迎通过[邮件](mailto:zhuqlfx@gmail.com)与我联系，交流合适的岗位。**

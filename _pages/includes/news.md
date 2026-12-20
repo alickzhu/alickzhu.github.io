@@ -2,6 +2,7 @@
 
 - *2026.12*: 🎉 1 paper accepted to [ICLR 2027](https://iclr.cc/Conferences/2027)
 - *2026.11*: 🎉 1 paper accepted to [EACL 2026](https://2026.eacl.org/)
+- *2026.11*: 🧑‍💻 Completed an 18-month research internship at [Microsoft Research Asia (MSRA)](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) <img src='/images/logos/microsoft.svg' style="width: 3em; vertical-align: middle;">
 - *2026.09*: 🎉 3 papers accepted to [NeurIPS 2026](https://neurips.cc/Conferences/2026)
 - *2026.07*: 🎉 1 paper accepted to [EMNLP 2026](https://2026.emnlp.org/) (**Oral**🌟)
 - *2026.07*: 🎉 1 paper accepted to [ASE 2026](https://conf.researchr.org/home/ase-2026)
@@ -10,7 +11,6 @@
 - *2026.04*: 🎉 1 paper accepted to [ACL 2026](https://2026.aclweb.org/) (Demo Track)
 - *2025.11*: 🎉 1 paper accepted to [AAAI 2026](https://aaai.org/conference/aaai/aaai-26/) (**Oral**🌟)
 - *2025.08*: 🎉 1 paper accepted to [EMNLP 2025](https://2025.emnlp.org/) 
-- *2025.05*: 🧑‍💻 Started internship at [Microsoft Research Asia (MSRA)](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) <img src='/images/logos/microsoft.svg' style="width: 3em; vertical-align: middle;">  
 - *2025.05*: 🎉 1 paper accepted to [ACL 2025](https://2025.aclweb.org/index.html)  
 - *2025.05*: 🎉 1 paper accepted to [ICML 2025](https://icml.cc/Conferences/2025) (**Spotlight**🌟)  
 - *2024.11*: 💬 Invited talk: ["Complex Reasoning in Narratives with LLMs"](https://sist.bfsu.edu.cn/info/1391/1591.htm), Beijing Foreign Studies University  

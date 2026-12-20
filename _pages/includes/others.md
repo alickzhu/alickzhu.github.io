@@ -15,7 +15,7 @@
 [//]: # (- *2020.12*, Non-autoregressive Speech Synthesis, Huawei Noah's Ark Lab internal talk)
 
 # 💻 Works and Internships
-- *2025.05 - Present*, Microsoft Research Asia <img src='/images/logos/microsoft.svg' style="width: 4em;">, Beijing, China.(_Internship_)
+- *2025.05 - 2026.11*, Microsoft Research Asia <img src='/images/logos/microsoft.svg' style="width: 4em;">, Beijing, China.(_Internship_)
 - *2023.04 - 2023.08*, Baidu <img src='/images/logos/baidu.svg' style="width: 3.5em;">, Shanghai, China.
 - *2022.06 - 2022.09*, Shopee <img src='/images/logos/shopee.svg' style="width: 3.5em;">, Shanghai, China.(_Internship_) 
 - *2021.08 - 2022.04*, Tencent Music Entertainment Group <img src='/images/logos/tencent-music.svg' style="width: 2em;">, Shenzhen, China.(_Internship_)
