@@ -4,6 +4,17 @@
 
 ## 🤔 LLM Reasoning, Decoding & Code Intelligence
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR-2027</div><img src='/images/papers/syntaxbpe.png' alt="Overview of the two-stage SyntaxBPE tokenizer construction process" width="100%" style="padding-top: 1.75rem; background: white;"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[SyntaxBPE: Learning Which Code Boundaries to Cross](https://openreview.net/forum?id=sFUbqvhx3m) <br>
+**Qinglin Zhu**, Zhenghao Lin, Yeyun Gong, Yulan He, Lin Gui, Weizhu Chen.
+
+- Learns which code boundaries BPE merges can cross and uses program structure to build a tokenizer that runs without a parser.<br>
+- Improves code generation over GPT-style tokenizers in experiments with 1B, 3B, and 7B code language models.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML-2026</div><img src='/images/papers/pull-requests.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -56,9 +67,6 @@ Hanqi Yan\*, **Qinglin Zhu**\* , Xinyu Wang, Lin Gui, Yulan He. [![GitHub](https
 </div>
 </div>
 
-- ``ICLR-2027`` [SyntaxBPE: Learning Which Code Boundaries to Cross](https://openreview.net/forum?id=sFUbqvhx3m) <br>
-  **Qinglin Zhu**, Zhenghao Lin, Yeyun Gong, Yulan He, Lin Gui, Weizhu Chen. <br>
-  Uses program structure to learn which code boundaries BPE merges can cross, yielding a parser-free tokenizer for deployment.
 - ``ICML-2026`` [Stop the Flip-Flop: Context-Preserving Verification for Fast Revocable Diffusion Decoding](https://arxiv.org/abs/2602.06161) <br>
   Yanzheng Xiang, Lan Wei, Yizhen Yao, **Qinglin Zhu**, Hanqi Yan, et al.
 - ``ICML-2026`` [Linear Ensembles Wash Away Watermarks: On the Fragility of Distributional Perturbations in LLMs]() <br>

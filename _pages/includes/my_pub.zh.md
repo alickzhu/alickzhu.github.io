@@ -5,6 +5,17 @@
 
 ## 🤔 LLM Reasoning, Decoding & Code Intelligence
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR-2027</div><img src='/images/papers/syntaxbpe.png' alt="SyntaxBPE 两阶段分词器构建流程" width="100%" style="padding-top: 1.75rem; background: white;"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[SyntaxBPE: Learning Which Code Boundaries to Cross](https://openreview.net/forum?id=sFUbqvhx3m) <br>
+**Qinglin Zhu**, Zhenghao Lin, Yeyun Gong, Yulan He, Lin Gui, Weizhu Chen.
+
+- 学习 BPE 合并可以跨越哪些代码边界，并利用程序结构构建部署时无需解析器的分词器。<br>
+- 在 1B、3B 和 7B 代码语言模型的实验中，相比 GPT 风格的分词器提升了代码生成表现。
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML-2026</div><img src='/images/papers/pull-requests.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -57,9 +68,6 @@ Hanqi Yan\*, **Qinglin Zhu**\* , Xinyu Wang, Lin Gui, Yulan He. [![GitHub](https
 </div>
 </div>
 
-- ``ICLR-2027`` [SyntaxBPE: Learning Which Code Boundaries to Cross](https://openreview.net/forum?id=sFUbqvhx3m) <br>
-  **Qinglin Zhu**, Zhenghao Lin, Yeyun Gong, Yulan He, Lin Gui, Weizhu Chen. <br>
-  利用程序结构学习 BPE 合并可以跨越哪些代码边界，构建部署时无需解析器的分词器。
 - ``ICML-2026`` [Stop the Flip-Flop: Context-Preserving Verification for Fast Revocable Diffusion Decoding](https://arxiv.org/abs/2602.06161) <br>
   Yanzheng Xiang, Lan Wei, Yizhen Yao, **Qinglin Zhu**, Hanqi Yan, et al.
 - ``ICML-2026`` [Linear Ensembles Wash Away Watermarks: On the Fragility of Distributional Perturbations in LLMs]() <br>
