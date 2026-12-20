@@ -1,5 +1,6 @@
 # 🔥 News
 
+- *2026.12*: 🎉 1 paper accepted to [ICLR 2027](https://iclr.cc/Conferences/2027)
 - *2026.11*: 🎉 1 paper accepted to [EACL 2026](https://2026.eacl.org/)
 - *2026.09*: 🎉 3 papers accepted to [NeurIPS 2026](https://neurips.cc/Conferences/2026)
 - *2026.07*: 🎉 1 paper accepted to [EMNLP 2026](https://2026.emnlp.org/) (**Oral**🌟)

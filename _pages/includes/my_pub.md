@@ -56,6 +56,9 @@ Hanqi Yan\*, **Qinglin Zhu**\* , Xinyu Wang, Lin Gui, Yulan He. [![GitHub](https
 </div>
 </div>
 
+- ``ICLR-2027`` [SyntaxBPE: Learning Which Code Boundaries to Cross](https://openreview.net/forum?id=sFUbqvhx3m) <br>
+  **Qinglin Zhu**, Zhenghao Lin, Yeyun Gong, Yulan He, Lin Gui, Weizhu Chen. <br>
+  Uses program structure to learn which code boundaries BPE merges can cross, yielding a parser-free tokenizer for deployment.
 - ``ICML-2026`` [Stop the Flip-Flop: Context-Preserving Verification for Fast Revocable Diffusion Decoding](https://arxiv.org/abs/2602.06161) <br>
   Yanzheng Xiang, Lan Wei, Yizhen Yao, **Qinglin Zhu**, Hanqi Yan, et al.
 - ``ICML-2026`` [Linear Ensembles Wash Away Watermarks: On the Fragility of Distributional Perturbations in LLMs]() <br>
