@@ -98,6 +98,10 @@
 }
 
 $scroll_offset : 2em;
+[id^="paper-"] {
+    scroll-margin-top: 4rem;
+}
+
 h1:before, .anchor:before { 
     content: ''; 
     display: block; 

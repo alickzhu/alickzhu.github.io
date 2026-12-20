@@ -3,9 +3,9 @@
 
 (* 共同一作, † 通讯作者)
 
-## 🤔 LLM Reasoning, Decoding & Code Intelligence
+## 💻 代码智能
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR-2027</div><img class="paper-image-wide" src='/images/papers/syntaxbpe.png' alt="SyntaxBPE 两阶段分词器构建流程" width="100%"></div></div>
+<div class='paper-box' id='paper-syntaxbpe'><div class='paper-box-image'><div><div class="badge">ICLR-2027</div><img class="paper-image-wide" src='/images/papers/syntaxbpe.png' alt="SyntaxBPE 两阶段分词器构建流程" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [SyntaxBPE: Learning Which Code Boundaries to Cross](https://openreview.net/forum?id=sFUbqvhx3m) <br>
@@ -16,7 +16,7 @@
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML-2026</div><img src='/images/papers/pull-requests.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' id='paper-clean-pr'><div class='paper-box-image'><div><div class="badge">ICML-2026</div><img src='/images/papers/pull-requests.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Pull Requests as a Training Signal for Repo-Level Code Editing](https://arxiv.org/abs/2602.07457) <br>
@@ -27,7 +27,14 @@
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS-2026</div><img src='/images/papers/lrd.png' alt="sym" width="100%"></div></div>
+- ``NeurIPS-2026`` <a id="paper-patches-to-trajectories" href="https://arxiv.org/abs/2605.21996">From Patches to Trajectories: Privileged Process Supervision for Software-Engineering Agents</a> <br>
+  Murong Ma, Tianyu Chen, Yun Lin, Shuai Lu, **Qinglin Zhu**, Yeyun Gong, Zhiyong Huang, Peng Cheng, Yan Lu, Jin Song Dong.
+- ``ASE-2026`` [Synthesizing File-Level Data for Unit Test Generation with Chain-of-Thoughts via Self-Debugging](https://arxiv.org/abs/2602.03181) <br>
+  Ziyue Hua, Tianyu Chen, Yeyun Gong, Shuai Lu, Peng Cheng, **Qinglin Zhu**, et al.
+
+## 🤔 大语言模型推理、解码与可靠性
+
+<div class='paper-box' id='paper-lrd'><div class='paper-box-image'><div><div class="badge">NeurIPS-2026</div><img src='/images/papers/lrd.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Latent Refinement Decoding: Enhancing Diffusion Language Models by Refining Belief States](https://arxiv.org/abs/2510.11052) <br>
@@ -37,7 +44,7 @@
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML-2025 Spotlight</div><img src='/images/papers/soft-reasoning.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' id='paper-soft-reasoning'><div class='paper-box-image'><div><div class="badge">ICML-2025 Spotlight</div><img src='/images/papers/soft-reasoning.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Soft Reasoning: Navigating Solution Spaces in Large Language Models through Controlled Embedding Exploration](https://www.arxiv.org/abs/2505.24688) [![GitHub](https://img.shields.io/badge/GitHub--blue?logo=github&style=social)](https://github.com/alickzhu/Soft-Reasoning)  <br>
@@ -74,16 +81,12 @@ Hanqi Yan\*, **Qinglin Zhu**\* , Xinyu Wang, Lin Gui, Yulan He. [![GitHub](https
   Zhihao Wu, Gracia Gong, **Qinglin Zhu**, Yudong Chen, Runcong Zhao.
 - ``ICML-2026`` [Detecting Contextual Hallucinations in LLMs with Frequency-Aware Attention](https://arxiv.org/abs/2602.18145) <br>
   Siya Qi, Yudong Chen, Runcong Zhao, **Qinglin Zhu**, Zhanghao Hu, et al.
-- ``ASE-2026`` [Synthesizing File-Level Data for Unit Test Generation with Chain-of-Thoughts via Self-Debugging](https://arxiv.org/abs/2602.03181) <br>
-  Ziyue Hua, Tianyu Chen, Yeyun Gong, Shuai Lu, Peng Cheng, **Qinglin Zhu**, et al.
 - ``EMNLP-2025`` [Sparse Activation Editing for Reliable Instruction Following in Narratives](https://arxiv.org/abs/2505.16505) <br>
   Runcong Zhao, Chengyu Cao, **Qinglin Zhu**, et al.
-- ``NeurIPS-2026`` [From Patches to Trajectories: Privileged Process Supervision for Software-Engineering Agents](https://arxiv.org/abs/2605.21996) <br>
-  Murong Ma, Tianyu Chen, Yun Lin, Shuai Lu, **Qinglin Zhu**, Yeyun Gong, Zhiyong Huang, Peng Cheng, Yan Lu, Jin Song Dong.
 
 ## 🔍 Retrieval and Memory for LLMs
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS-2026</div><img src='/images/papers/xmemory.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' id='paper-xmemory'><div class='paper-box-image'><div><div class="badge">NeurIPS-2026</div><img src='/images/papers/xmemory.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Beyond RAG for Agent Memory: Retrieval by Decoupling and Aggregation](https://arxiv.org/abs/2602.02007) <br>
@@ -94,7 +97,7 @@ Zhanghao Hu\*, **Qinglin Zhu**\*, Runcong Zhao, Di Liang, Hanqi Yan, Yulan He, L
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI-2026 Oral</div><img src='/images/papers/sps-aaai.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' id='paper-xcompress'><div class='paper-box-image'><div><div class="badge">AAAI-2026 Oral</div><img src='/images/papers/sps-aaai.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Beyond Perplexity: Let the Reader Select Retrieval Summaries via Spectrum Projection Score](https://ojs.aaai.org/index.php/AAAI/article/view/40371) <br>
